@@ -1,5 +1,7 @@
 # Annual Leave, Cc'ing Nobody
 
+[![make.fun](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+
 ![Rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/gunawanp-ux/late-work-excuse-20261225/rank.svg)
 ![Reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/gunawanp-ux/late-work-excuse-20261225/reward.svg)
 
